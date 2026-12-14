@@ -1,0 +1,55 @@
+@font-face { font-family: "Atkinson"; src: url(fuentes/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url(fuentes/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --miel: #F5B700; --miel-osc: #8A6200; --tinta: #1C1B18; --gris: #5F5A50; --papel: #FAF8F3; --tarjeta: #FFFFFF; --borde: #E8E1D1; --verde: #146C3A; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Atkinson", system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--tinta); background: var(--papel); }
+a { color: var(--miel-osc); }
+:focus-visible { outline: 3px solid var(--miel-osc); outline-offset: 3px; border-radius: 6px; }
+.ancho { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+h1, h2, h3 { line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.3rem, 6vw, 3.5rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin-bottom: 14px; }
+h3 { font-size: 1.15rem; margin-bottom: 6px; }
+p { margin: 0 0 12px; max-width: 64ch; }
+header.barra { padding: 16px 0; }
+header.barra .ancho { display: flex; align-items: center; gap: 12px; }
+header.barra img { width: 40px; height: 40px; border-radius: 10px; }
+header.barra b { font-size: 1.25rem; }
+header.barra nav { margin-left: auto; display: flex; gap: 18px; font-weight: 700; }
+header.barra nav a { text-decoration: none; color: var(--tinta); }
+@media (max-width: 640px) { header.barra nav a:not(.boton) { display: none; } }
+.boton { display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 24px; border-radius: 16px;
+  background: var(--miel); color: #1C1B18 !important; font-weight: 700; font-size: 1.05rem; text-decoration: none; }
+.boton:hover { background: #E2A800; }
+.boton.chico { min-height: 42px; padding: 0 16px; font-size: .95rem; border-radius: 12px; }
+.nota { color: var(--gris); font-size: .95rem; }
+.portada { padding: 30px 0 56px; }
+.portada .ancho { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+@media (max-width: 860px) { .portada .ancho { grid-template-columns: 1fr; } }
+.portada .bajada { font-size: 1.25rem; color: #3A362E; margin: 16px 0 24px; }
+.lema { color: var(--miel-osc); font-weight: 700; font-size: 1.3rem; margin-top: 8px; }
+.telefonos { display: flex; gap: 16px; justify-content: center; }
+.pantalla { width: 100%; max-width: 230px; border-radius: 26px; border: 6px solid var(--tinta); display: block; background: #111; }
+.telefonos .pantalla:nth-child(2) { margin-top: 40px; }
+section { padding: 56px 0; }
+.fondo { background: #F2EDE1; }
+.grilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 36px; margin-top: 26px; }
+@media (max-width: 860px) { .grilla { grid-template-columns: 1fr; } }
+.grilla .item b { display: block; font-size: 1.1rem; margin-bottom: 4px; }
+.pasos { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+@media (max-width: 860px) { .pasos { grid-template-columns: 1fr; } }
+.pasos li { display: flex; flex-direction: column; gap: 10px; }
+.pasos .num { font-size: 2.4rem; font-weight: 700; color: var(--miel-osc); line-height: 1; }
+footer { padding: 30px 0 48px; color: var(--gris); font-size: .95rem; }
+footer .ancho { display: flex; flex-wrap: wrap; gap: 18px; }
+/* Política */
+.doc { max-width: 760px; padding-bottom: 40px; }
+.doc h1 { font-size: clamp(2rem, 5vw, 2.6rem); margin: 8px 0 6px; }
+.doc h2 { font-size: 1.45rem; margin: 34px 0 10px; }
+.doc ul { padding-left: 22px; margin: 0 0 12px; }
+.doc li { margin-bottom: 6px; max-width: 64ch; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 16px; background: var(--tarjeta); border-radius: 12px; overflow: hidden; font-size: .97rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--borde); }
+th { background: #F2EDE1; }
+.recuadro { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; margin: 10px 0 16px; }
